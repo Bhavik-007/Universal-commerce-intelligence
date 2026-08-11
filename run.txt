@@ -1,0 +1,10 @@
+-----------------------------------------------------------
+
+##Start FastAPI Gateway (app.py):
+uvicorn app:app --reload --port 8000
+
+##Start Kafka Stream Worker (worker.py) (in another terminal):
+python worker.py
+
+##Launch Streamlit Dashboard (streamlit_app.py) (in another terminal):
+streamlit run streamlit_app.py

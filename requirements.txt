@@ -1,0 +1,32 @@
+# --- Web & API Framework ---
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# --- LLM Orchestration & LangGraph Framework ---
+langchain>=0.2.0
+langchain-core>=0.2.0
+langgraph>=0.1.0
+langchain-ollama>=0.1.0
+langchain-openai>=0.1.0
+
+# --- Model Context Protocol (MCP) ---
+fastmcp>=0.1.0
+langchain-mcp-adapters>=0.1.0
+
+# --- User Interface ---
+streamlit>=1.32.0
+pillow>=10.0.0
+
+# --- Streaming Broker & Caching (Docker Connectors) ---
+kafka-python>=2.0.2
+redis>=5.0.1
+
+# --- Relational Database Drivers (SQL Server) ---
+pyodbc>=5.1.0
+
+# --- Asynchronous Support & Utilities ---
+asyncio>=3.4.3
+typing-extensions>=4.10.0
